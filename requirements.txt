@@ -1,0 +1,6 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.11.0+cpu; sys_platform == "linux"
+torch==2.11.0; sys_platform != "linux"
+tokenizers==0.22.1
+streamlit==1.69.0
+huggingface-hub==1.33.0
